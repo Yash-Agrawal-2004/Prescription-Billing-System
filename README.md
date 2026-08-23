@@ -118,29 +118,47 @@ License activation is machine-bound and validated locally by the application.
 
 ## 🖥️ Application Screenshots
 
-Screenshots demonstrating the application's major windows and workflows will be added here.
+### 📝 Main Prescription Window
 
-### Main Prescription Window
+The main workspace provides patient information, diagnosis entry, medicine selection, quantity management, and English/Hindi dosage handling.
 
 ![Prescription Billing System - Main Window](screenshots/main-window.png)
 
-### Medicine Dictionary
+### 💊 Medicine Dictionary
+
+Manage and search medicines using medicine codes, names, strengths, dosage forms, manufacturers, and notes.
 
 ![Prescription Billing System - Medicine Dictionary](screenshots/medicine-dictionary.png)
 
-### Doctor Dictionary
+### 👨‍⚕️ Doctor Management
 
-![Prescription Billing System - Doctor Dictionary](screenshots/doctor-dictionary.png)
+Manage multiple doctors, their qualifications, registration numbers, specializations, contact information, and default-doctor settings.
 
-### Print Preview
+![Prescription Billing System - Doctor Management](screenshots/doctor-dictionary.png)
+
+### 🖨️ Prescription Print Preview
+
+Preview the generated prescription before printing, including clinic, doctor, patient, diagnosis, medicine, and dosage information.
 
 ![Prescription Billing System - Print Preview](screenshots/print-preview.png)
 
-### Clinic Dashboard
+### 📊 Clinic Dashboard
 
-![Prescription Billing System - Dashboard](screenshots/dashboard.png)
+The dashboard provides an overview of patient visits and medicine distribution.
 
-> Additional screenshots covering activation, clinic settings, preferences, search, and license information can be added as required.
+![Prescription Billing System - Dashboard Overview](screenshots/dashboard-overview.png)
+
+### 📈 Dashboard Statistics & Reports
+
+Additional dashboard information includes patient and prescription statistics, recent prescriptions, frequently prescribed medicines, and dashboard export functionality.
+
+![Prescription Billing System - Dashboard Details](screenshots/dashboard-details.png)
+
+### 🔐 Software Activation
+
+The offline activation system uses a machine-bound license workflow and provides a 1-day evaluation option.
+
+![Prescription Billing System - Software Activation](screenshots/activation.png)
 
 ---
 
