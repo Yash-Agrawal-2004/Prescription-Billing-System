@@ -122,37 +122,37 @@ License activation is machine-bound and validated locally by the application.
 
 The main workspace provides patient information, diagnosis entry, medicine selection, quantity management, and English/Hindi dosage handling.
 
-![Prescription Billing System - Main Window](screenshots/main-window.png)
+![Prescription Billing System - Main Window](screenshots/main-window.PNG)
 
 ### 💊 Medicine Dictionary
 
 Manage and search medicines using medicine codes, names, strengths, dosage forms, manufacturers, and notes.
 
-![Prescription Billing System - Medicine Dictionary](screenshots/medicine-dictionary.png)
+![Prescription Billing System - Medicine Dictionary](screenshots/medicine-dictionary.PNG)
 
 ### 👨‍⚕️ Doctor Management
 
 Manage multiple doctors, their qualifications, registration numbers, specializations, contact information, and default-doctor settings.
 
-![Prescription Billing System - Doctor Management](screenshots/doctor-dictionary.png)
+![Prescription Billing System - Doctor Management](screenshots/doctor-dictionary.PNG)
 
 ### 🖨️ Prescription Print Preview
 
 Preview the generated prescription before printing, including clinic, doctor, patient, diagnosis, medicine, and dosage information.
 
-![Prescription Billing System - Print Preview](screenshots/print-preview.png)
+![Prescription Billing System - Print Preview](screenshots/print-preview.PNG)
 
 ### 📊 Clinic Dashboard
 
 The dashboard provides an overview of patient visits and medicine distribution.
 
-![Prescription Billing System - Dashboard Overview](screenshots/dashboard-overview.png)
+![Prescription Billing System - Dashboard Overview](screenshots/dashboard-overview.PNG)
 
 ### 📈 Dashboard Statistics & Reports
 
 Additional dashboard information includes patient and prescription statistics, recent prescriptions, frequently prescribed medicines, and dashboard export functionality.
 
-![Prescription Billing System - Dashboard Details](screenshots/dashboard-details.png)
+![Prescription Billing System - Dashboard Details](screenshots/dashboard-details.PNG)
 
 ### 🔐 Software Activation
 
