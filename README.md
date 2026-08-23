@@ -290,7 +290,7 @@ For commercial licensing enquiries, please include your clinic requirements and 
 
 ## 👨‍💻 Developer
 
-###Yash Agrawal
+### Yash Agrawal
 
 **B.Tech — Information Technology**
 
