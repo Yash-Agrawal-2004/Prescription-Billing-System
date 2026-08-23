@@ -172,7 +172,7 @@ The application is designed for normal offline operation after installation and 
 
 Download the latest Windows installer:
 
-**[Prescription Billing System v1.0.0](./PrescriptionBillingSystemSetup_v1.0.0.exe)**
+**[Prescription Billing System v1.0.0](Releases/v1.0.0/PrescriptionBillingSystemSetup_v1.0.0.exe)**
 
 The installer provides the packaged desktop application for Windows.
 
