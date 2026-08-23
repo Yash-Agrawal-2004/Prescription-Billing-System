@@ -168,13 +168,15 @@ The application is designed for normal offline operation after installation and 
 
 ## ⬇️ Download
 
-### Windows Installer
+### Latest Windows Release
 
-Download the latest Windows installer:
+Download the latest stable version of **Prescription Billing System** from GitHub Releases.
 
-**[Prescription Billing System v1.0.0](Releases/v1.0.0/PrescriptionBillingSystemSetup_v1.0.0.exe)**
+**[Download Prescription Billing System v1.0.0](https://github.com/Yash-Agrawal-2004/Prescription-Billing-System/releases/latest)**
 
-The installer provides the packaged desktop application for Windows.
+The release includes the Windows installer:
+
+`PrescriptionBillingSystemSetup_v1.0.0.exe`
 
 ---
 
