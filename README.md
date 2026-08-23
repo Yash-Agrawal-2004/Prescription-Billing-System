@@ -274,3 +274,40 @@ Automatic Backup
 Multiple Doctor Support
         +
 Offline Licensing
+```
+
+---
+
+## 📞 Support
+
+For licensing, product information, installation assistance, or commercial enquiries:
+
+Email: *yashagrawalyash2@gmail.com*
+
+For commercial licensing enquiries, please include your clinic requirements and the number of doctors who will use the software.
+
+---
+
+## 👨‍💻 Developer
+
+###Yash Agrawal
+
+**B.Tech — Information Technology**
+
+GitHub: **@Yash-Agrawal-2004**
+
+---
+
+## ⚠️ Disclaimer
+
+Prescription Billing System is a software tool intended to assist with prescription and clinic administration workflows.
+
+The software does not provide medical diagnosis or treatment recommendations. Medical decisions remain the responsibility of qualified healthcare professionals.
+
+Users should ensure that their use of the software complies with applicable privacy, record-keeping, and healthcare regulations in their jurisdiction.
+
+---
+
+## ⭐ Product Feedback
+
+For product feedback, licensing enquiries, or feature requests, please contact the developer through the repository profile.
